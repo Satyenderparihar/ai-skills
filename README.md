@@ -1,10 +1,6 @@
-# Suraj AI Skills Mega Pack (66 Skills)
+# Satyanarayan AI Skills Mega Pack (66 Skills)
 
-Complete all-in-one Agent Skills bundle by **Suraj Adhikary** — works with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex**, and **Antigravity**.
-
-- **YouTube:** https://www.youtube.com/@suraajadhikary
-- **Telegram:** https://t.me/surajadhikary_ai_tech
-- **Instagram:** https://www.instagram.com/suraajadhikary?lqvp=M3M5Y3JzMGhkaXQ2
+Complete all-in-one Agent Skills bundle by **Satyanarayan Verma** — works with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex**, and **Antigravity**.
 
 ---
 
@@ -22,7 +18,7 @@ Complete all-in-one Agent Skills bundle by **Suraj Adhikary** — works with **A
 > 💡 **Tip:** Antigravity shares a **20,000-token** customization budget across active skills/MCPs, so install only the skills you actively use (or toggle unused ones OFF inside AntiGem).
 
 ### Method 2: 1-Command Terminal Install (AntiGem / Termux)
-1. Download & extract `Suraj_AI_Skills_Mega_Pack.zip` (or `git clone https://github.com/Satyenderparihar/satyanarayan-ai-skills.git`).
+1. Download & extract `Satyanarayan_AI_Skills_Mega_Pack.zip` (or `git clone https://github.com/Satyenderparihar/satyanarayan-ai-skills.git`).
 2. Open **AntiGem Terminal** inside the folder and run:
    ```bash
    # Creator, Video Editing, Coding, REA & Security Pack (40 skills — recommended)
