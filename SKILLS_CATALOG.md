@@ -1,10 +1,10 @@
-# Satyanarayan AI Skills Mega Pack — Full Catalog (74 Skills)
+# Satyanarayan AI Skills Mega Pack — Full Catalog (75 Skills)
 
-Total Skills Included: **74** (`48` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
+Total Skills Included: **75** (`49` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
 
 > **Note:** Every folder inside `skills/` uses standard `SKILL.md` format (lowercase kebab-case), compatible with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex CLI**, and **Antigravity IDE**.
 
-## 01. Video Editing, Motion & Thumbnails (Editing Skills) (11)
+## 01. Video Editing, Motion & Thumbnails (Editing Skills) (12)
 
 | Skill Folder (`skills/...`) | Origin | Extras | What It Does |
 | :--- | :--- | :---: | :--- |
@@ -12,6 +12,7 @@ Total Skills Included: **74** (`48` Creator/Editing/Coding/REA + `26` Cloud/BigQ
 | `documentary-2d-animation` | Satyanarayan Custom | `prompt.txt` | End-to-end 2D flat-vector documentary animation director and video generator in the Depth Theory style, built for Indian audiences with Hinglish/Hindi voiceover... |
 | `horror-2d-animation` | Satyanarayan Custom | — | Create complete horror 2D animated story videos end to end with suspenseful Hindi/Hinglish/English scripts, consistent 2D horror characters, atmospheric scenes, and MP4 rendering... |
 | `kids-gemini` | Satyanarayan Custom | — | Create complete vertical 9:16 kids motivational 2D cartoon animation videos end to end with Hindi/Hinglish/English scripts, expressive characters, captions, and MP4 rendering... |
+| `money-explainer-reels` | Satyanarayan Custom | — | Make short illustrated money and economics explainer videos in simple Hinglish (inflation, compound interest, EMI, UPI, GST) from idea to voiceover-timed MP4... |
 | `motion-graphics-director` | Antigravity Global | `scripts/` | Direct and render professional-grade motion graphics video — kinetic typography, explainer animations, social/hook edits, logo stings and transitions —... |
 | `mystery-documentary-skill` | Satyanarayan Custom | — | Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube... |
 | `neon` | Satyanarayan Custom | `scripts/` | Guided end-to-end pipeline for creating professionally edited 1080p evidence-board documentary videos in code with continuous camera work, pinned cards, maps, stamps, and SFX... |
