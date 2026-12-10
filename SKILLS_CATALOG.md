@@ -4,7 +4,7 @@ Total Skills Included: **69** (`43` Creator/Editing/Coding/REA + `26` Cloud/BigQ
 
 > **Note:** Every folder inside `skills/` uses standard `SKILL.md` format (lowercase kebab-case), compatible with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex CLI**, and **Antigravity IDE**.
 
-## 01. Video Editing, Motion & Thumbnails (Editing Skills) (5)
+## 01. Video Editing, Motion & Thumbnails (Editing Skills) (6)
 
 | Skill Folder (`skills/...`) | Origin | Extras | What It Does |
 | :--- | :--- | :---: | :--- |
@@ -12,6 +12,7 @@ Total Skills Included: **69** (`43` Creator/Editing/Coding/REA + `26` Cloud/BigQ
 | `motion-graphics-director` | Antigravity Global | `scripts/` | Direct and render professional-grade motion graphics video — kinetic typography, explainer animations, social/hook edits, logo stings and transitions —... |
 | `mystery-documentary-skill` | Satyanarayan Custom | — | Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube... |
 | `reanimate` | Antigravity Global | `scripts/` | Reverse-engineer a motion graphic and rebuild it as an editable HyperFrames (HTML + GSAP) composition, then render it and compare the render to the... |
+| `shadow-puppet-theatre` | Satyanarayan Custom | `src/` | Black lace-cut puppets on rods behind a lamp-lit cloth screen, drawn in code in the browser with synthesized sound, storyboard runner, 16:9 player, and 9:16 vertical reel builder... |
 | `thumbnail-director` | Antigravity Global | `scripts/` | Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths,... |
 
 ## 02. AI Design, Image, Video & Social (Canva / Figma / Sora / ImageGen) (11)
