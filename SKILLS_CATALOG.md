@@ -1,10 +1,10 @@
-# Satyanarayan AI Skills Mega Pack — Full Catalog (71 Skills)
+# Satyanarayan AI Skills Mega Pack — Full Catalog (72 Skills)
 
-Total Skills Included: **71** (`45` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
+Total Skills Included: **72** (`46` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
 
 > **Note:** Every folder inside `skills/` uses standard `SKILL.md` format (lowercase kebab-case), compatible with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex CLI**, and **Antigravity IDE**.
 
-## 01. Video Editing, Motion & Thumbnails (Editing Skills) (8)
+## 01. Video Editing, Motion & Thumbnails (Editing Skills) (9)
 
 | Skill Folder (`skills/...`) | Origin | Extras | What It Does |
 | :--- | :--- | :---: | :--- |
@@ -13,6 +13,7 @@ Total Skills Included: **71** (`45` Creator/Editing/Coding/REA + `26` Cloud/BigQ
 | `horror-2d-animation` | Satyanarayan Custom | — | Create complete horror 2D animated story videos end to end with suspenseful Hindi/Hinglish/English scripts, consistent 2D horror characters, atmospheric scenes, and MP4 rendering... |
 | `motion-graphics-director` | Antigravity Global | `scripts/` | Direct and render professional-grade motion graphics video — kinetic typography, explainer animations, social/hook edits, logo stings and transitions —... |
 | `mystery-documentary-skill` | Satyanarayan Custom | — | Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube... |
+| `neon` | Satyanarayan Custom | `scripts/` | Guided end-to-end pipeline for creating professionally edited 1080p evidence-board documentary videos in code with continuous camera work, pinned cards, maps, stamps, and SFX... |
 | `reanimate` | Antigravity Global | `scripts/` | Reverse-engineer a motion graphic and rebuild it as an editable HyperFrames (HTML + GSAP) composition, then render it and compare the render to the... |
 | `shadow-puppet-theatre` | Satyanarayan Custom | `src/` | Black lace-cut puppets on rods behind a lamp-lit cloth screen, drawn in code in the browser with synthesized sound, storyboard runner, 16:9 player, and 9:16 vertical reel builder... |
 | `thumbnail-director` | Antigravity Global | `scripts/` | Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths,... |
