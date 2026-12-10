@@ -1,4 +1,4 @@
-# Suraj AI Skills Mega Pack — Full Catalog (66 Skills)
+# Satyanarayan AI Skills Mega Pack — Full Catalog (66 Skills)
 
 Total Skills Included: **66** (`40` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
 
