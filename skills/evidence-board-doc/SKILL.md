@@ -1,5 +1,5 @@
 ---
-name: aigeek-documentary
+name: evidence-board-doc
 description: Guided end-to-end pipeline for creating professionally edited 1080p evidence-board documentary videos in code with continuous camera work, pinned cards, maps, pixel-accurate red annotations, typed labels, stamps, vintage 2D silent-film inserts, and synthesized music/SFX across recent news, historical, and UFO documentary topics (60 seconds to 20 minutes). Use when the user asks to "use this skill", "use the aigeek documentary skill", "make an aigeek documentary", "make a documentary video", "make an evidence-board video", "animate this history script", or "turn my voiceover into a documentary".
 ---
 

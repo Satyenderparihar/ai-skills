@@ -1,5 +1,5 @@
 ---
-name: gemini
+name: story-shorts-3d
 description: Make finished vertical 9:16 animated story shorts end to end — offers three fact-checked topics, writes the script (English or Hinglish when requested), takes the user's voiceover audio file and builds a moving 3D animated vertical video (photorealistic textures and cutout sprites, moving 3D camera, procedural music and sound effects, synced bold outlined captions, render, and QA check), and writes the title, description, and tags on request. Use whenever the user mentions RicksClips-Engine, invokes this skill, or asks for a short, video, story topics, script, or SEO for a short.
 ---
 
