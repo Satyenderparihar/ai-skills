@@ -1,14 +1,15 @@
-# Satyanarayan AI Skills Mega Pack — Full Catalog (70 Skills)
+# Satyanarayan AI Skills Mega Pack — Full Catalog (71 Skills)
 
-Total Skills Included: **70** (`44` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
+Total Skills Included: **71** (`45` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
 
 > **Note:** Every folder inside `skills/` uses standard `SKILL.md` format (lowercase kebab-case), compatible with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex CLI**, and **Antigravity IDE**.
 
-## 01. Video Editing, Motion & Thumbnails (Editing Skills) (7)
+## 01. Video Editing, Motion & Thumbnails (Editing Skills) (8)
 
 | Skill Folder (`skills/...`) | Origin | Extras | What It Does |
 | :--- | :--- | :---: | :--- |
 | `3d-shorts-skill` | Satyanarayan Custom | `scripts/` | Create 3D animated Shorts with custom style bible, shot craft, voiceover alignment, SFX, and automated rendering... |
+| `documentary-2d-animation` | Satyanarayan Custom | `prompt.txt` | End-to-end 2D flat-vector documentary animation director and video generator in the Depth Theory style, built for Indian audiences with Hinglish/Hindi voiceover... |
 | `horror-2d-animation` | Satyanarayan Custom | — | Create complete horror 2D animated story videos end to end with suspenseful Hindi/Hinglish/English scripts, consistent 2D horror characters, atmospheric scenes, and MP4 rendering... |
 | `motion-graphics-director` | Antigravity Global | `scripts/` | Direct and render professional-grade motion graphics video — kinetic typography, explainer animations, social/hook edits, logo stings and transitions —... |
 | `mystery-documentary-skill` | Satyanarayan Custom | — | Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube... |
