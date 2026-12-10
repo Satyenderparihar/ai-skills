@@ -1,13 +1,14 @@
-# Satyanarayan AI Skills Mega Pack — Full Catalog (67 Skills)
+# Satyanarayan AI Skills Mega Pack — Full Catalog (68 Skills)
 
-Total Skills Included: **67** (`41` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
+Total Skills Included: **68** (`42` Creator/Editing/Coding/REA + `26` Cloud/BigQuery)
 
 > **Note:** Every folder inside `skills/` uses standard `SKILL.md` format (lowercase kebab-case), compatible with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex CLI**, and **Antigravity IDE**.
 
-## 01. Video Editing, Motion & Thumbnails (Editing Skills) (4)
+## 01. Video Editing, Motion & Thumbnails (Editing Skills) (5)
 
 | Skill Folder (`skills/...`) | Origin | Extras | What It Does |
 | :--- | :--- | :---: | :--- |
+| `horror-2d-animation` | Satyanarayan Custom | — | Create complete horror 2D animated story videos end to end with suspenseful Hindi/Hinglish/English scripts, consistent 2D horror characters, atmospheric scenes, and MP4 rendering... |
 | `motion-graphics-director` | Antigravity Global | `scripts/` | Direct and render professional-grade motion graphics video — kinetic typography, explainer animations, social/hook edits, logo stings and transitions —... |
 | `mystery-documentary-skill` | Satyanarayan Custom | — | Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube... |
 | `reanimate` | Antigravity Global | `scripts/` | Reverse-engineer a motion graphic and rebuild it as an editable HyperFrames (HTML + GSAP) composition, then render it and compare the render to the... |
